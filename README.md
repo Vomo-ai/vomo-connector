@@ -1,5 +1,9 @@
 # VOMO Connector
 
+[![VOMO Connector on Glama](https://glama.ai/mcp/servers/Vomo-ai/vomo-connector/badges/score.svg)](https://glama.ai/mcp/servers/Vomo-ai/vomo-connector)
+
+[Official documentation](https://vomo.ai/cli) · [Remote MCP listing on Glama](https://glama.ai/mcp/connectors/io.github.Vomo-ai/vomo)
+
 Search and read your existing VOMO meeting notes and original transcripts in AI assistants that support remote MCP.
 
 ## Connect
