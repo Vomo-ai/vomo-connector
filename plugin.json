@@ -15,5 +15,14 @@
     "productivity"
   ],
   "repository": "https://github.com/Vomo-ai/vomo-connector",
-  "license": "MIT"
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "VOMO",
+        "shortDescription": "Search and read your VOMO meeting notes and transcripts.",
+        "composerIcon": "./assets/icon.png"
+      }
+    }
+  }
 }
