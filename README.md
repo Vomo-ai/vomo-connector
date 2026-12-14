@@ -1,5 +1,7 @@
 # VOMO Connector
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vomo-ai-vomo-connector-1600baa0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vomo-ai-vomo-connector-1600baa0)
+
 [![VOMO Connector on Glama](https://glama.ai/mcp/servers/Vomo-ai/vomo-connector/badges/score.svg)](https://glama.ai/mcp/servers/Vomo-ai/vomo-connector)
 
 [Official documentation](https://vomo.ai/cli) · [Remote MCP listing on Glama](https://glama.ai/mcp/connectors/io.github.Vomo-ai/vomo)
